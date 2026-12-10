@@ -13,20 +13,20 @@
 
 ![Meu cantinho](https://github.com/user-attachments/assets/b0b17066-e497-4242-8925-1724c3387bf1)
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
 -  Sou um novo programador tentando entrar nesse mundo!
 -  Trabalhando em sites e automações 
 -  Aprendendo um pouco de tudo pelo caminho
-- 📍 Brasil · ^_____^
+-  Brasil · ^_____^
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,git,github,vscode,cloudflare,vercel&theme=dark&perline=9" alt="Tecnologias" />
 </div>
 
-## 🚀 Projetos em destaque
+##  Projetos em destaque
 
 | Projeto | O que é |
 | --- | --- |
@@ -35,7 +35,7 @@
 | [**Passador de cartas Yu-Gi-Oh**](https://github.com/Emmlo0/projeto-Passador-de-cartas-de-Yu-Gi-Oh) | Um passador de cartas de Yu-Gi-Oh clássico :) |
 | [**Clone do Spotify**](https://github.com/Emmlo0/Spotify) | Réplica da página inicial do Spotify |
 
-## 📊 Estatísticas
+##  Estatísticas
 
 <div align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Emmlo0&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
@@ -46,7 +46,7 @@
   <img src="https://streak-stats.demolab.com/?user=Emmlo0&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
-## 🐍 Minhas contribuições
+##  Minhas contribuições
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emmlo0/Emmlo0/output/snake-dark.svg" />
@@ -54,14 +54,14 @@
   <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/Emmlo0/Emmlo0/output/snake-dark.svg" />
 </picture>
 
-## 🌐 Minhas redes
+##  Minhas redes
 
 <div>
   <a href="https://www.instagram.com/maneco.__" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/Emmlo0" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
-## 🏅 Meus certificados
+##  Meus certificados
 
 <div>
 <img src="https://github.com/user-attachments/assets/8bfd396d-90b1-4e6f-a560-5a92e4796d4b" width="500px" />
