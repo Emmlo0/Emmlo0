@@ -15,10 +15,10 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🌱 Sou um novo programador tentando entrar nesse mundo!
-- 🔭 Trabalhando em sites e automações com JavaScript
-- 📚 Aprendendo Node.js, Git e um pouco de tudo pelo caminho
-- 📍 Brasil · ☕ movido a café (igual ao patinho)
+-  Sou um novo programador tentando entrar nesse mundo!
+-  Trabalhando em sites e automações 
+-  Aprendendo um pouco de tudo pelo caminho
+- 📍 Brasil · ^_____^
 
 ## 🛠️ Tecnologias
 
